@@ -733,8 +733,8 @@ function renderModal() {
   const on = state.wish.has(p.id);
   const imgs = [p.image, p.zoom];
   const sizes = p.sizes.map((s) => `
-    <button class="size-btn ${m.size === s.label ? 'is-active' : ''}" data-size="${s.label}" ${s.soldOut ? 'disabled' : ''} aria-pressed="${m.size === s.label}">
-      ${s.label}${s.soldOut ? ' · 품절' : ''}
+    <button class="size-btn ${m.size === s.label ? 'is-active' : ''}" data-size="${s.label}" ${s.soldOut ? 'disabled title="품절"' : ''} aria-label="${s.label}${s.soldOut ? ' 품절' : ''}" aria-pressed="${m.size === s.label}">
+      ${s.label}
     </button>`).join('');
   const colors = p.colors.map((c, i) => `
     <button class="color-dot ${i === m.color ? 'is-active' : ''}" style="background:${c.hex}" data-color="${i}" title="${c.name}" aria-label="색상 ${c.name}" aria-pressed="${i === m.color}"></button>`).join('');
@@ -904,8 +904,8 @@ el.grid.addEventListener('click', (e) => {
   if (quick) {
     e.stopPropagation();
     const p = byId(quick.dataset.quick);
-    const size = p.sizes.length === 1 ? p.sizes[0].label : (p.sizes.find((s) => !s.soldOut)?.label || 'FREE');
-    addToCart(p.id, 0, size, 1);
+    if (p.sizes.length > 1) { openProduct(p.id); return; }
+    addToCart(p.id, 0, p.sizes[0].label, 1);
     return;
   }
   const opener = e.target.closest('[data-open]');
@@ -1171,6 +1171,11 @@ document.querySelector('[data-shop-look]')?.addEventListener('click', () => {
 /* keyboard */
 document.addEventListener('keydown', (e) => {
   if (e.key !== 'Escape') return;
+  if (el.headerSearch.classList.contains('is-open')) {
+    el.headerSearch.classList.remove('is-open');
+    el.searchToggle.setAttribute('aria-expanded', 'false');
+    el.searchToggle.classList.remove('is-active');
+  }
   if (el.modal.classList.contains('is-open')) { closeModal(); return; }
   if (el.cartDrawer.classList.contains('is-open')) { closeCart(); return; }
   if (el.menu.classList.contains('is-open')) closeMenu();
