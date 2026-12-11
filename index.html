@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>BLUSH HOUR — 가장 사랑스러운 순간을 입다</title>
+<meta name="description" content="10·20대를 위한 감성 패션·라이프스타일 셀렉트숍, 블러시 아워. 소프트 핑크 무드의 트렌디한 의류, 가방, 액세서리를 만나보세요." />
+<meta name="theme-color" content="#FFF7F9" />
+<meta property="og:title" content="BLUSH HOUR — 가장 사랑스러운 순간을 입다" />
+<meta property="og:description" content="WINTER 2026 · SEOUL. 소프트 핑크 무드의 감성 셀렉트숍." />
+<meta property="og:image" content="assets/images/hero.webp" />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FCE7F3'/%3E%3Cpath d='M32 47s-13-8.1-13-17.2C19 24.4 23 21 27.2 21c2 0 3.9 1 4.8 2.6C32.9 22 34.8 21 36.8 21 41 21 45 24.4 45 29.8 45 38.9 32 47 32 47z' fill='%23B23A5B'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ───────────── Announcement marquee ───────────── -->
+<div class="announce" aria-label="공지">
+  <div class="announce-track">
+    <div class="announce-group">
+      <span>WINTER 2026 NEW DROP</span><i>♡</i>
+      <span>신규 가입 10% 쿠폰 <b>WELCOME10</b></span><i>♡</i>
+      <span>5만원 이상 무료배송</span><i>♡</i>
+      <span>결제 시 <b>PINK10</b> 코드로 10% 추가 할인</span><i>♡</i>
+      <span>평일 오후 2시 이전 당일 출고</span><i>♡</i>
+    </div>
+    <div class="announce-group" aria-hidden="true">
+      <span>WINTER 2026 NEW DROP</span><i>♡</i>
+      <span>신규 가입 10% 쿠폰 <b>WELCOME10</b></span><i>♡</i>
+      <span>5만원 이상 무료배송</span><i>♡</i>
+      <span>결제 시 <b>PINK10</b> 코드로 10% 추가 할인</span><i>♡</i>
+      <span>평일 오후 2시 이전 당일 출고</span><i>♡</i>
+    </div>
+  </div>
+</div>
+
+<!-- ───────────── Header ───────────── -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <button class="icon-btn menu-open-btn" id="menuOpen" aria-label="메뉴 열기" aria-expanded="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+    </button>
+
+    <a class="brand" href="#top" aria-label="BLUSH HOUR 홈">
+      <span class="brand-script">Blush</span><span class="brand-block">HOUR</span>
+    </a>
+
+    <nav class="main-nav" aria-label="주 메뉴">
+      <a href="#shop" data-cat="전체" data-sort="new">NEW</a>
+      <a href="#shop" data-cat="상의">상의</a>
+      <a href="#shop" data-cat="아우터">아우터</a>
+      <a href="#shop" data-cat="가방·잡화">가방·잡화</a>
+      <a href="#shop" data-cat="액세서리">액세서리</a>
+      <a href="#editorial">에디토리얼</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="검색 열기" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      </button>
+      <button class="icon-btn" id="wishToggle" aria-label="위시리스트 보기" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.4-4.6-7.4-9.8C4.6 6.9 7 5 9.7 5c1.4 0 2.3.7 2.3 1.6C12 5.7 12.9 5 14.3 5 17 5 19.4 6.9 19.4 10.2 19.4 15.4 12 20 12 20z"/></svg>
+        <span class="count-badge" id="wishCount">0</span>
+      </button>
+      <button class="icon-btn cart-btn" id="cartToggle" aria-label="장바구니 열기">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8.5h13l-1 11.5h-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg>
+        <span class="count-badge" id="cartCount">0</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- expanding search panel -->
+  <div class="header-search" id="headerSearch">
+    <div class="header-search-inner">
+      <svg viewBox="0 0 24 24" class="search-ico" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <input type="search" id="searchInputHeader" placeholder="어떤 아이템을 찾고 있나요? 니트, 백, 액세서리…" aria-label="상품 검색" autocomplete="off" />
+      <button class="icon-btn" id="searchClose" aria-label="검색 닫기">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- mobile menu -->
+<div class="menu-panel" id="menuPanel" aria-hidden="true">
+  <div class="menu-head">
+    <span class="brand"><span class="brand-script">Blush</span><span class="brand-block">HOUR</span></span>
+    <button class="icon-btn" id="menuClose" aria-label="메뉴 닫기">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <nav class="menu-nav">
+    <a href="#shop" data-cat="전체" data-sort="new">NEW ARRIVALS <em>새로 들어온 아이템</em></a>
+    <a href="#shop" data-cat="상의">상의 <em>Tops</em></a>
+    <a href="#shop" data-cat="아우터">아우터 <em>Outerwear</em></a>
+    <a href="#shop" data-cat="하의">하의 <em>Bottoms</em></a>
+    <a href="#shop" data-cat="원피스">원피스 <em>Dresses</em></a>
+    <a href="#shop" data-cat="가방·잡화">가방·잡화 <em>Bags &amp; Goods</em></a>
+    <a href="#shop" data-cat="액세서리">액세서리 <em>Jewelry</em></a>
+    <a href="#editorial">에디토리얼 <em>The Pink Edit</em></a>
+  </nav>
+  <div class="menu-foot">
+    <p>BLUSH CLUB 가입하고 10% 쿠폰 받기</p>
+    <button class="btn btn-dark" data-join>쿠폰 받기</button>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ───────────── Hero ───────────── -->
+  <section class="hero">
+    <div class="hero-blob hero-blob-a" aria-hidden="true"></div>
+    <div class="hero-blob hero-blob-b" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span>WINTER 2026 · SEOUL</p>
+        <h1>가장 사랑스러운<br /><em>순간</em>을 입다</h1>
+        <p class="hero-desc">
+          부드러운 블러시 핑크와 크리스프한 화이트.<br />
+          10·20대를 위한 감성 셀렉트숍, <b>블러시 아워</b>에서
+          지금 가장 트렌디한 실루엣을 만나보세요.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-dark" href="#shop">지금 쇼핑하기 <span class="arrow">→</span></a>
+          <a class="btn btn-ghost" href="#editorial">에디토리얼 보기</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>12</b><span>NEW ARRIVALS</span></li>
+          <li><b>4.9<span class="star">★</span></b><span>평균 만족도</span></li>
+          <li><b>1,200+</b><span>이번 주 위시리스트</span></li>
+        </ul>
+      </div>
+
+      <div class="hero-visual">
+        <figure class="hero-figure">
+          <img src="assets/images/hero.webp" alt="크림 블레이저와 핑크 니트를 입은 모델의 윈터 룩북" width="1000" height="1250" fetchpriority="high" />
+          <figcaption class="visually-hidden">BLUSH HOUR 2026 윈터 룩북</figcaption>
+        </figure>
+
+        <button class="hero-tag" type="button" id="heroTag" aria-label="소프트 크롭 케이블 니트 상세 보기">
+          <img src="assets/images/p01-knit.webp" alt="" width="56" height="70" />
+          <div>
+            <span>LOOK 01 · BEST</span>
+            <b>소프트 크롭 케이블 니트</b>
+            <em>39,200원</em>
+          </div>
+        </button>
+
+        <div class="hero-stamp" aria-hidden="true">
+          <svg viewBox="0 0 120 120" class="stamp-ring">
+            <defs><path id="stampPath" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" /></defs>
+            <text><textPath href="#stampPath" startOffset="0">BLUSH HOUR · WINTER 2026 · SEOUL · </textPath></text>
+          </svg>
+          <svg class="stamp-heart" viewBox="0 0 24 24"><path d="M12 20s-7.4-4.6-7.4-9.8C4.6 6.9 7 5 9.7 5c1.4 0 2.3.7 2.3 1.6C12 5.7 12.9 5 14.3 5 17 5 19.4 6.9 19.4 10.2 19.4 15.4 12 20 12 20z"/></svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── Trust strip ───────────── -->
+  <section class="trust" aria-label="쇼핑 혜택">
+    <ul class="trust-inner">
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 7.5h11v9h-11zM13.5 10.5h4l3 3v3h-7z"/><circle cx="6.5" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg>
+        <div><b>5만원 이상 무료배송</b><span>제주·도서산간 제외</span></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.6-5.9"/><path d="M4 4v4h4"/></svg>
+        <div><b>30일 무료 반품</b><span>받은 날부터 30일 이내</span></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
+        <div><b>안전 결제</b><span>카드·카카오페이·토스</span></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12.5a7.5 7.5 0 0 1-11 6.6L4 20.5l1.5-4.6A7.5 7.5 0 1 1 20 12.5z"/></svg>
+        <div><b>1:1 스타일링 상담</b><span>평일 10:00 – 18:00</span></div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ───────────── Shop ───────────── -->
+  <section class="shop" id="shop">
+    <div class="shop-head">
+      <div>
+        <p class="section-eyebrow">THE SHOP</p>
+        <h2>지금, 가장 사랑받는 아이템</h2>
+      </div>
+      <p class="shop-sub">매주 월·목, 새로운 셀렉션이 도착해요.</p>
+    </div>
+
+    <div class="toolbar" id="toolbar">
+      <div class="chips" role="tablist" aria-label="카테고리">
+        <button class="chip is-active" data-cat="전체" role="tab" aria-selected="true">전체</button>
+        <button class="chip" data-cat="상의" role="tab" aria-selected="false">상의</button>
+        <button class="chip" data-cat="아우터" role="tab" aria-selected="false">아우터</button>
+        <button class="chip" data-cat="가방·잡화" role="tab" aria-selected="false">가방·잡화</button>
+        <button class="chip" data-cat="액세서리" role="tab" aria-selected="false">액세서리</button>
+        <button class="chip" data-cat="하의" role="tab" aria-selected="false">하의</button>
+        <button class="chip" data-cat="원피스" role="tab" aria-selected="false">원피스</button>
+      </div>
+
+      <div class="toolbar-right">
+        <label class="search-field" for="searchInput">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+          <input id="searchInput" type="search" placeholder="상품명·카테고리 검색" autocomplete="off" aria-label="상품 검색" />
+        </label>
+        <div class="select-wrap">
+          <label class="visually-hidden" for="sortSelect">정렬</label>
+          <select id="sortSelect">
+            <option value="recommend">추천순</option>
+            <option value="new">신상품순</option>
+            <option value="low">낮은 가격순</option>
+            <option value="high">높은 가격순</option>
+            <option value="discount">할인율 높은순</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="result-bar">
+      <p id="resultCount" aria-live="polite">총 12개 상품</p>
+      <button class="reset-link" id="resetFilters" hidden>필터 초기화</button>
+    </div>
+
+    <div class="product-grid" id="productGrid" aria-live="polite"></div>
+
+    <div class="empty-state" id="emptyState" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <h3>찾으시는 상품이 없어요</h3>
+      <p>다른 키워드로 검색하거나 필터를 초기화해 보세요.</p>
+      <button class="btn btn-dark" id="emptyReset">전체 상품 보기</button>
+    </div>
+  </section>
+
+  <!-- ───────────── Editorial ───────────── -->
+  <section class="editorial" id="editorial">
+    <div class="editorial-inner">
+      <div class="editorial-media">
+        <img src="assets/images/editorial.webp" alt="핑크와 크림 니트를 입은 두 친구의 쇼핑 룩" width="1000" height="1250" loading="lazy" />
+        <span class="editorial-badge">THE PINK EDIT · VOL. 03</span>
+      </div>
+      <div class="editorial-copy">
+        <p class="section-eyebrow">BLUSH HOUR EDIT</p>
+        <h2>겨울에도,<br />핑크는 계속된다</h2>
+        <p class="editorial-lead">
+          차가운 공기 속에서 더 반짝이는 블러시 톤. 니트 한 장, 사틴 스커트 하나로
+          완성되는 이번 시즌의 데일리 룩을 제안해요.
+        </p>
+        <ul class="edit-list">
+          <li><span>01</span><div><b>톤 온 톤</b><p>크림과 핑크를 겹쳐 부드러운 깊이를 만들어요.</p></div></li>
+          <li><span>02</span><div><b>실버 포인트</b><p>볼드 체인 하나로 룩에 선명한 마침표를.</p></div></li>
+          <li><span>03</span><div><b>텍스처 믹스</b><p>케이블 니트 · 사틴 · 스웨이드의 대비를 즐겨요.</p></div></li>
+        </ul>
+        <button class="btn btn-dark" data-shop-look>에디토리얼 쇼핑하기 <span class="arrow">→</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── Club / newsletter ───────────── -->
+  <section class="club">
+    <div class="club-inner">
+      <div class="club-copy">
+        <p class="section-eyebrow">BLUSH CLUB</p>
+        <h2>가입하면 <em>10%</em> 쿠폰이 바로</h2>
+        <p>신상품 선공개, 멤버 전용 할인, 생일 쿠폰까지. 스팸은 보내지 않아요.</p>
+      </div>
+      <form class="club-form" id="clubForm" novalidate>
+        <label class="visually-hidden" for="clubEmail">이메일 주소</label>
+        <input id="clubEmail" type="email" placeholder="이메일 주소를 입력해 주세요" required />
+        <button class="btn btn-rose" type="submit">쿠폰 받기</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ───────────── Footer ───────────── -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand brand-lg"><span class="brand-script">Blush</span><span class="brand-block">HOUR</span></span>
+      <p>가장 사랑스러운 순간을 입다.<br />서울에서 시작한 감성 셀렉트숍.</p>
+      <div class="footer-social" aria-label="소셜 미디어">
+        <a href="#top" aria-label="인스타그램">IG</a>
+        <a href="#top" aria-label="틱톡">TT</a>
+        <a href="#top" aria-label="핀터레스트">PT</a>
+      </div>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <h3>SHOP</h3>
+        <a href="#shop" data-cat="전체">전체 상품</a>
+        <a href="#shop" data-cat="상의">상의</a>
+        <a href="#shop" data-cat="아우터">아우터</a>
+        <a href="#shop" data-cat="가방·잡화">가방·잡화</a>
+        <a href="#shop" data-cat="액세서리">액세서리</a>
+      </div>
+      <div>
+        <h3>HELP</h3>
+        <a href="#" data-info="주문/배송 조회">주문·배송 조회</a>
+        <a href="#" data-info="교환/반품 안내">교환·반품 안내</a>
+        <a href="#" data-info="사이즈 가이드">사이즈 가이드</a>
+        <a href="#" data-info="자주 묻는 질문">자주 묻는 질문</a>
+      </div>
+      <div>
+        <h3>ABOUT</h3>
+        <a href="#editorial">브랜드 스토리</a>
+        <a href="#" data-info="에디토리얼">에디토리얼</a>
+        <a href="#" data-info="매장 안내">매장 안내</a>
+        <a href="#" data-info="채용">채용</a>
+      </div>
+      <div class="footer-contact">
+        <h3>CONTACT</h3>
+        <p><b>1588-0000</b><br />평일 10:00 – 18:00<br />(점심 12:30 – 13:30)</p>
+        <p>hello@blushhour.kr</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-legal">
+    <p>© 2026 BLUSH HOUR. All rights reserved. · 본 사이트는 데모용으로 제작되었으며 실제 결제가 이루어지지 않습니다.</p>
+    <p>서울특별시 성수동 · 대표 박영준 · 사업자등록번호 000-00-00000</p>
+  </div>
+</footer>
+
+<!-- ───────────── Overlay / Drawer / Modal / Toast ───────────── -->
+<div class="overlay" id="overlay" hidden></div>
+
+<aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="장바구니">
+  <div class="drawer-head">
+    <h2>장바구니 <span id="drawerCount">(0)</span></h2>
+    <button class="icon-btn" id="cartClose" aria-label="장바구니 닫기">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="drawer-body" id="cartBody"><!-- rendered by app.js --></div>
+</aside>
+
+<div class="modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal-shell" id="modalShell"><!-- rendered by app.js --></div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <span class="toast-ico">✓</span>
+  <span class="toast-text"></span>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
